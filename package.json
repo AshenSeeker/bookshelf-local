@@ -1,0 +1,16 @@
+{
+  "name": "bookshelf-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地书库：元数据与简介索引、外部指标、检索排序、MCP 服务与轻量网页界面",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/web.js",
+    "mcp": "node src/mcp.js",
+    "crawl": "node src/crawl.js",
+    "test": "node test/run.js && node test/adapters.js && node test/mcp.js && node test/web.js"
+  }
+}

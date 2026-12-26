@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>书架 · 离线书目检索</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="shell">
+  <header id="global-bar">
+    <div class="brand">书架</div>
+    <div id="snapshot-bar" class="snapshot-bar">内容更新截止到 —— 的书库</div>
+    <div id="parse-badge" class="parse-badge">内置解析</div>
+    <nav id="nav">
+      <button data-page="home">首页</button>
+      <button data-page="browse">分类 / 标签</button>
+      <button data-page="results">结果</button>
+      <button data-page="detail">书籍详情</button>
+      <button data-page="recommend">推荐</button>
+      <button data-page="manage">书库管理</button>
+    </nav>
+  </header>
+  <div id="capsule-row" class="capsule-row" aria-label="当前生效条件"></div>
+  <main id="main"></main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
